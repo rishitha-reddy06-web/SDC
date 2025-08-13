@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<br>
+    <label > Enter the username:</label>
+    <input type="text" id='one' placeholder="enter the username">
+<br>
+    <label>Enter the password</label>
+    <input type='password' id="two" placeholder="enter the password">
+    <br>
+    <p id="three"> </p>
+   <button onclick="func()"> submit</button>
+
+    <script>
+        function func(){
+            let password='abc';
+            let givenp=document.getElementById('two').value;
+            let uname='rishitha';
+            let givenu=document.getElementById('one').value;
+            if (uname===givenu && password===givenp){
+                document.getElementById('three').innerText="YOUR LOGIN IS SUCCESSFULL";
+            }
+            else{
+                 document.getElementById('three').innerText="Try again wrong credentials"
+            }
+        }
+    </script>
+</body>
+</html>
